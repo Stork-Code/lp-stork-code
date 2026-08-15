@@ -298,7 +298,8 @@ const StorkCodeLP = () => {
       </section>
       {/* SECTION 2: IDENTIFICAÇÃO COM A DOR (White Theme) */}
       <section className="py-24 bg-white relative">
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="texture-elegant-light"></div>
+        <div className="max-w-7xl mx-auto px-6 relative">
           <div className="grid md:grid-cols-2 gap-16 items-center">
 
             {/* Visual: projetos reais no ar (janelas sobrepostas) */}
@@ -413,8 +414,9 @@ const StorkCodeLP = () => {
         </div>
       </section>
       {/* SECTION 4: SERVIÇOS */}
-      <section id="servicos" className="py-24 bg-gray-50">
-        <div className="max-w-7xl mx-auto px-6">
+      <section id="servicos" className="py-24 bg-gray-50 relative">
+        <div className="texture-elegant-light"></div>
+        <div className="max-w-7xl mx-auto px-6 relative">
            <div className="text-center mb-16 space-y-4">
              <span className="text-navy font-bold tracking-wider uppercase text-sm">O que fazemos</span>
              <h2 className="text-3xl md:text-4xl font-heading font-bold text-deepBlue">Soluções para cada etapa do seu negócio</h2>
@@ -631,8 +633,9 @@ const StorkCodeLP = () => {
       </section>
 
       {/* SECTION 6: PROCESSO */}
-      <section id="processo" className="py-24 bg-white border-t border-gray-100">
-        <div className="max-w-7xl mx-auto px-6">
+      <section id="processo" className="py-24 bg-white border-t border-gray-100 relative">
+        <div className="texture-elegant-light"></div>
+        <div className="max-w-7xl mx-auto px-6 relative">
           <div className="text-center mb-16 space-y-4">
              <span className="text-navy font-bold tracking-wider uppercase text-sm">Processo</span>
              <h2 className="text-3xl md:text-4xl font-heading font-bold text-deepBlue">
@@ -782,8 +785,9 @@ const StorkCodeLP = () => {
       </section>
 
       {/* SECTION: CTA FINAL */}
-      <section id="contato" className="py-24 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
+      <section id="contato" className="py-24 bg-white relative">
+        <div className="texture-elegant-light"></div>
+        <div className="max-w-6xl mx-auto px-6 relative">
           <div className="relative bg-deepBlue rounded-3xl px-8 py-16 md:px-16 md:py-20 text-center overflow-hidden">
             {/* Decoração */}
             <div className="texture-elegant"></div>
