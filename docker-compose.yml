@@ -1,0 +1,7 @@
+services:
+  lp:
+    build: .
+    container_name: lp-stork-code
+    ports:
+      - "8081:80"
+    restart: unless-stopped
