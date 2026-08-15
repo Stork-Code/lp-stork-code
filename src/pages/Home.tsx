@@ -214,6 +214,7 @@ const StorkCodeLP = () => {
       {/* SECTION 1: HERO */}
       <section className="relative min-h-screen flex items-center bg-deepBlue pt-20 overflow-hidden">
         <TechBackground />
+        <div className="texture-elegant"></div>
         {/* Abstract Glow */}
         <div className="absolute top-1/4 right-0 w-96 h-96 bg-navy rounded-full blur-[128px] opacity-40"></div>
         <div className="absolute bottom-0 left-0 w-64 h-64 bg-gold rounded-full blur-[100px] opacity-10"></div>
@@ -370,7 +371,7 @@ const StorkCodeLP = () => {
       <section id="solucao" className="py-24 bg-deepBlue relative overflow-hidden">
         {/* Background Gradients */}
         <div className="absolute inset-0 bg-gradient-to-br from-deepBlue to-[#0f2038]"></div>
-        <div className="absolute top-0 right-0 w-full h-full opacity-5" style={{backgroundImage: 'radial-gradient(#A1BCD3 1px, transparent 1px)', backgroundSize: '30px 30px'}}></div>
+        <div className="texture-elegant"></div>
 
         <div className="max-w-4xl mx-auto px-6 relative z-10 text-center space-y-8">
           <div className="inline-block p-3 rounded-full bg-navy/30 backdrop-blur border border-navy mb-4">
@@ -471,7 +472,7 @@ const StorkCodeLP = () => {
       {/* SECTION 5: PROJETOS (Portfólio) */}
       <section id="projetos" className="py-24 bg-deepBlue relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-deepBlue via-[#0d1c33] to-deepBlue"></div>
-        <div className="absolute top-0 left-0 w-full h-full opacity-5" style={{backgroundImage: 'radial-gradient(#A1BCD3 1px, transparent 1px)', backgroundSize: '30px 30px'}}></div>
+        <div className="texture-elegant"></div>
 
         <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="text-center mb-16 space-y-4">
@@ -541,7 +542,7 @@ const StorkCodeLP = () => {
       {/* CTA 2: ORÇAMENTO */}
       <section className="py-20 bg-gradient-to-br from-gold via-[#ffe066] to-gold relative overflow-hidden">
         {/* Decorative elements */}
-        <div className="absolute top-0 left-0 w-full h-full opacity-10" style={{backgroundImage: 'radial-gradient(#0A1628 1px, transparent 1px)', backgroundSize: '24px 24px'}}></div>
+        <div className="texture-elegant-dark"></div>
         <div className="absolute -top-20 -right-20 w-64 h-64 bg-white rounded-full blur-[80px] opacity-20"></div>
 
         <div className="max-w-6xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
@@ -671,7 +672,7 @@ const StorkCodeLP = () => {
       </section>
       {/* SECTION 7: VALORES */}
       <section id="valores" className="py-24 bg-deepBlue relative overflow-hidden">
-        <div className="absolute top-0 left-0 w-full h-full opacity-5" style={{backgroundImage: 'radial-gradient(#A1BCD3 1px, transparent 1px)', backgroundSize: '30px 30px'}}></div>
+        <div className="texture-elegant"></div>
 
         <div className="max-w-7xl mx-auto px-6 relative z-10">
            <div className="text-center mb-16 space-y-4">
@@ -766,6 +767,7 @@ const StorkCodeLP = () => {
         {/* Glows decorativos */}
         <div className="absolute -top-24 -left-24 w-80 h-80 bg-gold/10 rounded-full blur-[110px]"></div>
         <div className="absolute -bottom-24 -right-24 w-96 h-96 bg-deepBlue/70 rounded-full blur-[120px]"></div>
+        <div className="texture-elegant"></div>
 
         <div className="max-w-3xl mx-auto px-6 text-center space-y-6 relative z-10">
           <Quote className="w-10 h-10 text-gold mx-auto rotate-180" />
@@ -784,7 +786,7 @@ const StorkCodeLP = () => {
         <div className="max-w-6xl mx-auto px-6">
           <div className="relative bg-deepBlue rounded-3xl px-8 py-16 md:px-16 md:py-20 text-center overflow-hidden">
             {/* Decoração */}
-            <div className="absolute top-0 left-0 w-full h-full opacity-5" style={{backgroundImage: 'radial-gradient(#A1BCD3 1px, transparent 1px)', backgroundSize: '30px 30px'}}></div>
+            <div className="texture-elegant"></div>
             <div className="absolute -top-24 -right-24 w-72 h-72 bg-gold rounded-full blur-[110px] opacity-15"></div>
             <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-navy rounded-full blur-[110px] opacity-40"></div>
 
@@ -817,8 +819,9 @@ const StorkCodeLP = () => {
         </div>
       </section>
       {/* FOOTER */}
-      <footer className="bg-deepBlue pt-16 pb-24 border-t border-navy">
-        <div className="max-w-7xl mx-auto px-6">
+      <footer className="relative bg-deepBlue pt-16 pb-24 border-t border-navy overflow-hidden">
+        <div className="texture-elegant"></div>
+        <div className="max-w-7xl mx-auto px-6 relative z-10">
           <div className="grid md:grid-cols-3 gap-12 pb-12">
             {/* Brand */}
             <div className="space-y-4">
