@@ -140,7 +140,7 @@ const StorkCodeLP = () => {
   // Logo Component replacement for "Padrão.png"
   const Logo = () => (
     <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="cursor-pointer hover:opacity-80 transition-opacity">
-      <img src={logoImg} alt="Stork Code" className="h-12 w-auto object-contain" />
+      <img src={logoImg} alt="Stork Code" width="460" height="157" decoding="async" className="h-12 w-auto object-contain" />
     </button>
   );
 
@@ -322,7 +322,7 @@ const StorkCodeLP = () => {
                       <span className="w-2 h-2 rounded-full bg-[#28C840]"></span>
                       <span className="ml-2 flex-1 truncate text-[10px] text-gray-500 font-body bg-white rounded px-2 py-0.5">{shot.url}</span>
                     </div>
-                    <img src={shot.img} alt={shot.alt} loading="lazy" className="w-full aspect-[16/10] object-cover object-top" />
+                    <img src={shot.img} alt={shot.alt} loading="lazy" decoding="async" width="800" height="500" className="w-full aspect-[16/10] object-cover object-top" />
                   </div>
                 ))}
 
@@ -509,6 +509,9 @@ const StorkCodeLP = () => {
                     src={p.img}
                     alt={`Projeto ${p.name} desenvolvido pela Stork Code`}
                     loading="lazy"
+                    decoding="async"
+                    width="800"
+                    height="500"
                     className="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-deepBlue/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
