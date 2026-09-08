@@ -13,8 +13,8 @@ import gtConceptImg from '@assets/portfolio/gt-concept.jpg';
 import beproficientImg from '@assets/portfolio/beproficient.jpg';
 import traktorfestImg from '@assets/portfolio/traktorfest.jpg';
 
-const WHATSAPP_ORCAMENTO = 'https://wa.me/5542988284772?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto';
-const WHATSAPP_CONTATO = 'https://wa.me/5542988284772?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Stork%20Code';
+const WHATSAPP_ORCAMENTO = 'https://wa.me/5542984348332?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20o%20meu%20projeto';
+const WHATSAPP_CONTATO = 'https://wa.me/5542984348332?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Stork%20Code';
 
 const WhatsAppIcon = ({ className }: { className?: string }) => (
   <svg viewBox="0 0 24 24" className={className}>
@@ -862,7 +862,7 @@ const StorkCodeLP = () => {
               <h4 className="text-white font-heading font-bold mb-4 uppercase text-sm tracking-wider">Contato</h4>
               <div className="flex flex-col space-y-3 text-sm font-body">
                 <a href={WHATSAPP_CONTATO} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors inline-flex items-center gap-2">
-                  <Phone size={16} className="text-gold" /> (42) 98828-4772
+                  <Phone size={16} className="text-gold" /> (42) 98434-8332
                 </a>
                 <a href="https://www.instagram.com/stork_code/" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-gold transition-colors inline-flex items-center gap-2">
                   <Instagram size={16} className="text-gold" /> @stork_code
