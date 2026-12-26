@@ -25,7 +25,7 @@ for (const p of paginas) {
 ${cab}
 <link rel="icon" type="image/png" href="/icone_web.png"><link rel="apple-touch-icon" href="/icone_web.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="/css/site.css"></head>
 <body>
 ${parte('cabecalho').replace('{{alvo}}', p.alvo)}<main id="conteudo">
