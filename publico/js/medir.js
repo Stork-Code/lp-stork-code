@@ -1,5 +1,5 @@
 // Medição de contatos. Preencha os códigos para ligar. Vazio = desligado, e o aviso de cookies nem aparece.
-window.MEDIR = { ga4: '', clarity: '', pixel: '' };
+window.MEDIR = { ga4: 'G-FR9LRND0NL', clarity: 'zzowwiwdxv', pixel: '1156917687343007' };
 (() => {
   const M = window.MEDIR, CH = 'stork-medicao', ligado = M.ga4 || M.clarity || M.pixel;
   let ativo = false;
