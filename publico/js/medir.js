@@ -9,14 +9,15 @@ window.MEDIR = { ga4: 'G-FR9LRND0NL', clarity: 'zzowwiwdxv', pixel: '11569176873
     if (ativo) return; ativo = true;
     if (M.ga4) { window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); }; gtag('js', new Date()); gtag('config', M.ga4); script('https://www.googletagmanager.com/gtag/js?id=' + M.ga4); }
     if (M.clarity) { window.clarity = window.clarity || function () { (clarity.q = clarity.q || []).push(arguments); }; script('https://www.clarity.ms/tag/' + M.clarity); clarity('consent'); }
-    if (M.pixel) { const f = window.fbq = function () { f.callMethod ? f.callMethod.apply(f, arguments) : f.queue.push(arguments); }; f.push = f; f.loaded = true; f.version = '2.0'; f.queue = []; script('https://connect.facebook.net/en_US/fbevents.js'); fbq('init', M.pixel); fbq('track', 'PageView'); }
+    if (M.pixel) { const f = window.fbq = function () { f.callMethod ? f.callMethod.apply(f, arguments) : f.queue.push(arguments); }; f.push = f; f.loaded = true; f.version = '2.0'; f.queue = []; script('https://connect.facebook.net/en_US/fbevents.js'); fbq('set', 'autoConfig', false, M.pixel); fbq('init', M.pixel); fbq('track', 'PageView'); }
   };
   // contato = clique que abre o WhatsApp; perfil = resultado das 3 perguntas; projeto = visita a um projeto
   window.medir = (nome, dados = {}) => {
     if (!ativo) return;
     if (M.ga4) gtag('event', nome === 'contato' ? 'generate_lead' : nome, dados);
     if (M.clarity) clarity('event', nome);
-    if (M.pixel) nome === 'contato' ? fbq('track', 'Contact', dados) : fbq('trackCustom', nome, dados);
+    // o resultado das perguntas depende do faturamento: não vai para a Meta
+    if (M.pixel && nome !== 'perfil') nome === 'contato' ? fbq('track', 'Contact', dados) : fbq('trackCustom', nome, dados);
   };
   if (!ligado) return;
   const antes = guarda();

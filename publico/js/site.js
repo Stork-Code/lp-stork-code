@@ -42,7 +42,10 @@
       } else {
         p.textContent = tipo === 'serve' ? 'A sua loja tem o perfil da vaga. O próximo passo é a conversa de 20 minutos.' : 'Pode fazer sentido, mas vale conversar antes de qualquer proposta. São 20 minutos.';
         a.textContent = 'Solicitar proposta no WhatsApp'; a.dataset.zap = 'assessoria';
-        a.href = link(`Olá, ${vim} e queria uma proposta da assessoria de e-commerce. A loja vende ${d.venda} por mês, em ${d.canal}, e os pedidos ${d.bling}.`); a.target = '_blank'; a.rel = 'noopener';
+        // as respostas só vão na mensagem: ficam fora do endereço do botão, que as ferramentas de medição leem
+        const conversa = link(`Olá, ${vim} e queria uma proposta da assessoria de e-commerce. A loja vende ${d.venda} por mês, em ${d.canal}, e os pedidos ${d.bling}.`);
+        a.href = `https://wa.me/${NUM}`; a.target = '_blank'; a.rel = 'noopener';
+        a.onclick = ev => { ev.preventDefault(); const w = window.open(conversa, '_blank'); if (w) w.opener = null; else location.href = conversa; };
       }
       r.replaceChildren(p, a); r.hidden = false; medir('perfil', { resultado: tipo });
       r.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
