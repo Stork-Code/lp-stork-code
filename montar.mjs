@@ -1,9 +1,12 @@
 // Monta o site em dist/. Uso: node montar.mjs   (sem dependências)
 import { readFileSync as ler, writeFileSync, mkdirSync, cpSync, rmSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 const CONDICOES = false; // true quando prazo, pagamento e garantia da assessoria estiverem aprovados
 const MODULO = false; // true quando o serviço "Módulo para o seu sistema" estiver aprovado
 const SITE = 'https://www.storkcode.com.br';
 const parte = n => ler(new URL(`partes/${n}.html`, import.meta.url), 'utf8');
+// o navegador guarda js e css por 4 horas: o ?v muda junto com o arquivo
+const v = a => `${a}?v=${createHash('sha256').update(ler(new URL(`publico${a}`, import.meta.url))).digest('hex').slice(0, 8)}`;
 const paginas = [
   { arq: 'inicio', rota: '/', alvo: '#contato', zap: 'geral', titulo: 'Stork Code: sites, sistemas e assessoria de e-commerce', desc: 'Fábrica de software do Paraná. Sites, landing pages, sistemas sob medida e assessoria para lojas que vendem pela internet. Fale direto com quem faz.' },
   { arq: 'assessoria', rota: '/assessoria-de-ecommerce/', alvo: '#perfil', zap: 'assessoria', titulo: 'Assessoria de e-commerce | Stork Code', desc: 'Pedidos, estoque, preços, anúncios e site da sua loja acompanhados toda semana. Para lojas que vendem de R$ 60 mil a R$ 200 mil por mês. São 3 vagas.' },
@@ -26,11 +29,11 @@ ${cab}
 <link rel="icon" type="image/png" href="/icone_web.png"><link rel="apple-touch-icon" href="/icone_web.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
-<link rel="stylesheet" href="/css/site.css"></head>
+<link rel="stylesheet" href="${v('/css/site.css')}"></head>
 <body>
 ${parte('cabecalho').replace('{{alvo}}', p.alvo)}<main id="conteudo">
 ${c}</main>
-${parte('rodape').replace('{{zap}}', p.zap)}<script src="/js/medir.js"></script><script src="/js/site.js"></script>
+${parte('rodape').replace('{{zap}}', p.zap)}<script src="${v('/js/medir.js')}"></script><script src="${v('/js/site.js')}"></script>
 </body></html>
 `;
   const fim = p.rota.endsWith('/') ? `dist${p.rota}index.html` : `dist${p.rota}`;
